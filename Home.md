@@ -1,6 +1,8 @@
 ## Welcome to the Cjson wiki!
 
-![Cjson](https://emilbjorkeng.github.io/images/Cjson.png)
+<img src="https://emilbjorkeng.github.io/outside-host/Cjson.png" alt="Cjson" width="150"/>
+
+***
 
 > CJson is a header file I made so I would have a easier way to store data while making games. 
 > Short said it gives C/C++ json capabilities. 
