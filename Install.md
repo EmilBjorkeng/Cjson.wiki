@@ -1,8 +1,5 @@
-# How to install Cjson
-1. Clone the GitHub page or download the json.h file.
-2. Put the json.h file in your projects include folder.
-
-![Include Folder](https://emilbjorkeng.github.io/outside-host/include-folder.png)
-![json.h](https://emilbjorkeng.github.io/outside-host/json-h.png)
-
-3. Then you include it in your code by adding `#include "include/json.h"` to the top.
+How to install the CJson header file
+1. Clone the GitHub repository or download the json.h file from [here](https://github.com/Valate75/Cjson)
+2. Create a include folder inside your project if you don't have it yet
+3. Drag the json.h file into the include folder
+4. Include the header file in your project by adding `#include "include/json.h" to the top of your code`
