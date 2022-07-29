@@ -20,6 +20,6 @@ if (json[0][1] == 0)                                                // Read from
 ```
 if (condition)
 {
-    wJsonEdit("data.json", rJsonFindInd("data.json", "Data 1"), "1");     // Change the Data 1's value to be "1"
+    wJsonEdit("data.json", rJsonFindInd("data.json", "Data 1"), "1");     // Change the "Data 1"s value to be "1"
 }
 ```
